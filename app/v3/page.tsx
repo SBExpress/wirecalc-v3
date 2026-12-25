@@ -9,7 +9,7 @@ export default function V3Page() {
             Wire & Conduit Calculator
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-400">
-            v3.0 Beta — With NEC Tables & Voltage Drop Optimization
+            v3.0 Beta with NEC Tables & Voltage Drop Optimization
           </p>
         </div>
         <WireCalculatorV3 />
